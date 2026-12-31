@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "my-01",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Ibu negara Malaysia?",
+    "options": [
+      "14",
+      "+60",
+      "Kuala Lumpur",
+      "Selat Melaka"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "my-02",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Pusat pentadbiran persekutuan?",
+    "options": [
+      "Perak",
+      "16 September",
+      "KLIA",
+      "Putrajaya"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "my-03",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Bunga kebangsaan?",
+    "options": [
+      "14",
+      "Kedah",
+      "Kinabalu",
+      "Bunga raya"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "my-04",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Gunung tertinggi Malaysia?",
+    "options": [
+      "16 September",
+      "Kinabalu",
+      "KLIA",
+      "Selat Melaka"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-05",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri di Bawah Bayu?",
+    "options": [
+      "+60",
+      "Bunga raya",
+      "Putrajaya",
+      "Sabah"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "my-06",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Darul Aman?",
+    "options": [
+      "Selat Melaka",
+      "Kedah",
+      "16 September",
+      "Kuala Lumpur"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-07",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Darul Ridzuan?",
+    "options": [
+      "KLIA",
+      "Perak",
+      "+60",
+      "Selangor"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-08",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Darul Makmur?",
+    "options": [
+      "Selat Melaka",
+      "Pahang",
+      "Sungai Rajang",
+      "Bunga raya"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-09",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Darul Ehsan?",
+    "options": [
+      "Selangor",
+      "Terengganu",
+      "Johor",
+      "Pulau Pinang"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "my-10",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Darul Takzim?",
+    "options": [
+      "Bunga raya",
+      "31 Ogos",
+      "Kuala Lumpur",
+      "Johor"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "my-11",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Darul Naim?",
+    "options": [
+      "Johor",
+      "Bunga raya",
+      "Perlis",
+      "Kelantan"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "my-12",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Darul Iman?",
+    "options": [
+      "Terengganu",
+      "Perak",
+      "Putrajaya",
+      "Ringgit"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "my-13",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Darul Khusus?",
+    "options": [
+      "Negeri Sembilan",
+      "31 Ogos",
+      "Bunga raya",
+      "Sarawak"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "my-14",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Indera Kayangan?",
+    "options": [
+      "Johor",
+      "Kelantan",
+      "Perlis",
+      "Bunga raya"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "my-15",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri Bumi Kenyalang?",
+    "options": [
+      "Kinabalu",
+      "Sabah",
+      "Pahang",
+      "Sarawak"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "my-16",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Selat antara Semenanjung dan Sumatera?",
+    "options": [
+      "Ringgit",
+      "Selat Melaka",
+      "Kedah",
+      "Sarawak"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-17",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Mata wang Malaysia?",
+    "options": [
+      "Perlis",
+      "Sabah",
+      "Ringgit",
+      "KLIA"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "my-18",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Kod negara telefon Malaysia?",
+    "options": [
+      "+60",
+      "Perlis",
+      "Kuala Lumpur",
+      "Perak"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "my-19",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Bilangan jalur Jalur Gemilang?",
+    "options": [
+      "Kuala Lumpur",
+      "14",
+      "Perak",
+      "Kedah"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-20",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Bilangan bucu bintang Jalur Gemilang?",
+    "options": [
+      "Sabah",
+      "14",
+      "Putrajaya",
+      "Perak"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-21",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Tarikh Hari Kebangsaan?",
+    "options": [
+      "16 September",
+      "Kelantan",
+      "31 Ogos",
+      "Johor"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "my-22",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Tarikh Hari Malaysia?",
+    "options": [
+      "Perak",
+      "14",
+      "16 September",
+      "Bunga raya"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "my-23",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Lapangan terbang utama di Sepang?",
+    "options": [
+      "KLIA",
+      "Sarawak",
+      "31 Ogos",
+      "Terengganu"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "my-24",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Pulau Langkawi terletak di?",
+    "options": [
+      "Perlis",
+      "Kedah",
+      "Sabah",
+      "31 Ogos"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-25",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Bandar raya Kuching terletak di?",
+    "options": [
+      "16 September",
+      "Sarawak",
+      "Pahang",
+      "Johor"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-26",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Bandar raya Kota Kinabalu terletak di?",
+    "options": [
+      "Sabah",
+      "14",
+      "KLIA",
+      "Perak"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "my-27",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Sungai terpanjang Malaysia?",
+    "options": [
+      "Selat Melaka",
+      "31 Ogos",
+      "Sungai Rajang",
+      "Bunga raya"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "my-28",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Menara Berkembar Petronas terletak di?",
+    "options": [
+      "+60",
+      "Sabah",
+      "Kuala Lumpur",
+      "Bunga raya"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "my-29",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Bandar raya Georgetown terletak di?",
+    "options": [
+      "Perlis",
+      "Pulau Pinang",
+      "Selangor",
+      "31 Ogos"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "my-30",
+    "category": "Malaysia",
+    "text": "Apakah jawapan bagi: Negeri paling kecil mengikut keluasan?",
+    "options": [
+      "Bunga raya",
+      "Perlis",
+      "Sabah",
+      "Pahang"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "pa-01",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Planet terbesar?",
+    "options": [
+      "Nitrogen",
+      "O",
+      "Barometer",
+      "Musytari"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-02",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Planet paling dekat dengan Matahari?",
+    "options": [
+      "12",
+      "3",
+      "H2O",
+      "Utarid"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-03",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Planet merah?",
+    "options": [
+      "366",
+      "Asia",
+      "Marikh",
+      "Au"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "pa-04",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Planet bercincin yang terkenal?",
+    "options": [
+      "Bulan",
+      "Zuhal",
+      "3",
+      "DNA"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "pa-05",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Planet tempat kita tinggal?",
+    "options": [
+      "Bumi",
+      "Utarid",
+      "Hindi",
+      "Musytari"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "pa-06",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Satelit semula jadi Bumi?",
+    "options": [
+      "Musytari",
+      "Cheetah",
+      "Utarid",
+      "Bulan"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-07",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Bintang di pusat sistem suria?",
+    "options": [
+      "Fe",
+      "Au",
+      "Matahari",
+      "Barometer"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "pa-08",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Gas paling banyak dalam atmosfera?",
+    "options": [
+      "3",
+      "366",
+      "Pasifik",
+      "Nitrogen"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-09",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Simbol kimia air?",
+    "options": [
+      "366",
+      "Newton",
+      "Fe",
+      "H2O"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-10",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Simbol kimia oksigen?",
+    "options": [
+      "Marikh",
+      "DNA",
+      "O",
+      "Fotosintesis"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "pa-11",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Simbol kimia emas?",
+    "options": [
+      "Musytari",
+      "Au",
+      "Hindi",
+      "Cheetah"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "pa-12",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Simbol kimia besi?",
+    "options": [
+      "Jantung",
+      "Marikh",
+      "Cheetah",
+      "Fe"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-13",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Bilangan hari tahun lompat?",
+    "options": [
+      "366",
+      "Au",
+      "Barometer",
+      "7"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "pa-14",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Bilangan hari seminggu?",
+    "options": [
+      "Pasifik",
+      "Marikh",
+      "Joule",
+      "7"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-15",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Bilangan bulan setahun?",
+    "options": [
+      "Nitrogen",
+      "Musytari",
+      "4",
+      "12"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-16",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Bilangan sisi segi tiga?",
+    "options": [
+      "Musytari",
+      "3",
+      "H2O",
+      "DNA"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "pa-17",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Bilangan sisi segi empat sama?",
+    "options": [
+      "4",
+      "Cheetah",
+      "Matahari",
+      "Paru-paru"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "pa-18",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Benua terbesar?",
+    "options": [
+      "Asia",
+      "Nitrogen",
+      "3",
+      "DNA"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "pa-19",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Lautan terbesar?",
+    "options": [
+      "Jantung",
+      "7",
+      "Pasifik",
+      "Matahari"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "pa-20",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Lautan antara Afrika dan Australia?",
+    "options": [
+      "Au",
+      "Pasifik",
+      "Hindi",
+      "Nitrogen"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "pa-21",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Haiwan darat terpantas?",
+    "options": [
+      "3",
+      "Joule",
+      "Fe",
+      "Cheetah"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-22",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Organ mengepam darah?",
+    "options": [
+      "Bulan",
+      "Joule",
+      "H2O",
+      "Jantung"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-23",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Organ utama untuk bernafas?",
+    "options": [
+      "Paru-paru",
+      "Matahari",
+      "H2O",
+      "Joule"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "pa-24",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Alat mengukur suhu?",
+    "options": [
+      "Au",
+      "Termometer",
+      "Jantung",
+      "Paru-paru"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "pa-25",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Alat mengukur tekanan atmosfera?",
+    "options": [
+      "H2O",
+      "Joule",
+      "Utarid",
+      "Barometer"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-26",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Unit arus elektrik?",
+    "options": [
+      "Pasifik",
+      "O",
+      "Fe",
+      "Ampere"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-27",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Unit daya?",
+    "options": [
+      "12",
+      "Matahari",
+      "366",
+      "Newton"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-28",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Unit tenaga SI?",
+    "options": [
+      "Barometer",
+      "Ampere",
+      "Bumi",
+      "Joule"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "pa-29",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Proses tumbuhan menghasilkan makanan?",
+    "options": [
+      "12",
+      "Cheetah",
+      "Fotosintesis",
+      "Zuhal"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "pa-30",
+    "category": "Pengetahuan Am",
+    "text": "Apakah jawapan bagi: Bahan genetik dalam sel?",
+    "options": [
+      "Matahari",
+      "3",
+      "DNA",
+      "Newton"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-01",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama tempe?",
+    "options": [
+      "Daging",
+      "Thailand",
+      "Sepanyol",
+      "Kacang soya"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mk-02",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Negara asal sushi?",
+    "options": [
+      "Daging",
+      "Jepun",
+      "Pulut",
+      "Daun palas"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mk-03",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama guacamole?",
+    "options": [
+      "Cappuccino",
+      "Penne",
+      "Avokado",
+      "Lentil"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-04",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Pasta berbentuk tiub?",
+    "options": [
+      "Jagung",
+      "Tepung gandum",
+      "Korea",
+      "Penne"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mk-05",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Rempah memberi warna kuning kari?",
+    "options": [
+      "Jagung",
+      "Nira palma",
+      "Kunyit",
+      "Korea"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-06",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan asas tauhu?",
+    "options": [
+      "Tepung beras",
+      "Beras",
+      "Tepung gandum",
+      "Kacang soya"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mk-07",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama hummus?",
+    "options": [
+      "Daun palas",
+      "Kacang kuda",
+      "Kacang soya",
+      "Rumpai laut"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mk-08",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Buah untuk membuat jus oren?",
+    "options": [
+      "Oren",
+      "Korea",
+      "Jepun",
+      "Nira palma"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mk-09",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan asas roti biasa?",
+    "options": [
+      "Kacang soya",
+      "Oren",
+      "Tepung gandum",
+      "Avokado"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-10",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan asas nasi lemak?",
+    "options": [
+      "Nira palma",
+      "Beras",
+      "Epal",
+      "Sepanyol"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mk-11",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Daun pembungkus ketupat palas?",
+    "options": [
+      "Lentil",
+      "Daun palas",
+      "Vietnam",
+      "Epal"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mk-12",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama sambal belacan?",
+    "options": [
+      "Daging",
+      "Cili",
+      "Korea",
+      "Tepung gandum"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mk-13",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Sumber manis utama gula melaka?",
+    "options": [
+      "Nira palma",
+      "Vietnam",
+      "Beras",
+      "Sepanyol"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mk-14",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama tapai pulut?",
+    "options": [
+      "Pulut",
+      "Daun palas",
+      "Oren",
+      "Daun basil"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mk-15",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama cendol hijau?",
+    "options": [
+      "Mozzarella",
+      "Tepung beras",
+      "Thailand",
+      "Oren"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mk-16",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Minuman espresso dicampur susu berbuih?",
+    "options": [
+      "Vietnam",
+      "Kacang soya",
+      "Cappuccino",
+      "Daun basil"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-17",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Negara terkenal dengan kimchi?",
+    "options": [
+      "Pulut",
+      "Sepanyol",
+      "Vietnam",
+      "Korea"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mk-18",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Negara terkenal dengan tom yam?",
+    "options": [
+      "Thailand",
+      "Kacang kuda",
+      "Rumpai laut",
+      "Avokado"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mk-19",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Negara terkenal dengan pho?",
+    "options": [
+      "Tepung gandum",
+      "Beras",
+      "Vietnam",
+      "Korea"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-20",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Negara terkenal dengan paella?",
+    "options": [
+      "Tepung beras",
+      "Thailand",
+      "Sepanyol",
+      "Korea"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-21",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Keju tradisional untuk pizza margherita?",
+    "options": [
+      "Tepung beras",
+      "Kacang soya",
+      "Mozzarella",
+      "Daun basil"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-22",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama pesto hijau klasik?",
+    "options": [
+      "Oren",
+      "Kunyit",
+      "Daun basil",
+      "Jepun"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-23",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama falafel?",
+    "options": [
+      "Kacang kuda",
+      "Pulut",
+      "Lentil",
+      "Nira palma"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "mk-24",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama miso?",
+    "options": [
+      "Lentil",
+      "Kunyit",
+      "Thailand",
+      "Kacang soya"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "mk-25",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bijirin asas popcorn?",
+    "options": [
+      "Oren",
+      "Rumpai laut",
+      "Jagung",
+      "Thailand"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-26",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Buah utama dalam pai epal?",
+    "options": [
+      "Thailand",
+      "Epal",
+      "Tepung beras",
+      "Daun basil"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mk-27",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan asas agar-agar?",
+    "options": [
+      "Oren",
+      "Rumpai laut",
+      "Vietnam",
+      "Daun basil"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "mk-28",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama dhal?",
+    "options": [
+      "Daun basil",
+      "Tepung gandum",
+      "Lentil",
+      "Rumpai laut"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-29",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama tortilla jagung?",
+    "options": [
+      "Oren",
+      "Cili",
+      "Jagung",
+      "Mozzarella"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "mk-30",
+    "category": "Makanan",
+    "text": "Apakah jawapan bagi: Bahan utama serunding daging?",
+    "options": [
+      "Rumpai laut",
+      "Tepung gandum",
+      "Kunyit",
+      "Daging"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sj-01",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun kemerdekaan Persekutuan Tanah Melayu?",
+    "options": [
+      "Mesir Purba",
+      "1957",
+      "Itali",
+      "Britain"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-02",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Perdana Menteri Malaysia pertama?",
+    "options": [
+      "1914",
+      "Parameswara",
+      "Jepun",
+      "Tunku Abdul Rahman"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sj-03",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Perdana Menteri Malaysia kedua?",
+    "options": [
+      "Belanda",
+      "1989",
+      "Tun Abdul Razak",
+      "Belgium"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sj-04",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun pembentukan Malaysia?",
+    "options": [
+      "Belgium",
+      "Britain",
+      "1963",
+      "Kemboja"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sj-05",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tamadun terkenal dengan piramid Giza?",
+    "options": [
+      "1963",
+      "1957",
+      "Mesir Purba",
+      "Tunku Abdul Rahman"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sj-06",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Negara Tembok Besar?",
+    "options": [
+      "1963",
+      "1914",
+      "China",
+      "Titanic"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sj-07",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Kapal tenggelam pada 1912?",
+    "options": [
+      "1963",
+      "Belgium",
+      "1989",
+      "Titanic"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sj-08",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun Perang Dunia Pertama bermula?",
+    "options": [
+      "1914",
+      "1963",
+      "Tun Abdul Razak",
+      "Athens"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sj-09",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun Perang Dunia Kedua berakhir?",
+    "options": [
+      "Kemboja",
+      "Itali",
+      "1945",
+      "Belanda"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sj-10",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun manusia pertama mendarat di Bulan?",
+    "options": [
+      "1957",
+      "Jepun",
+      "Mahatma Gandhi",
+      "1969"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sj-11",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Angkasawan pertama di angkasa?",
+    "options": [
+      "Belanda",
+      "Yuri Gagarin",
+      "Itali",
+      "Rom"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-12",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Pelayar Eropah tiba di Melaka pada 1511?",
+    "options": [
+      "China",
+      "1963",
+      "1967",
+      "Portugis"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sj-13",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Kuasa Eropah mengambil alih Melaka pada 1641?",
+    "options": [
+      "1912",
+      "Belanda",
+      "Britain",
+      "Mahatma Gandhi"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-14",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Pengasas Kesultanan Melaka menurut tradisi?",
+    "options": [
+      "Yuri Gagarin",
+      "Parameswara",
+      "Kemboja",
+      "1989"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-15",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Bandar purba Pompeii terletak di?",
+    "options": [
+      "Athens",
+      "1896",
+      "Itali",
+      "China"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sj-16",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Colosseum terletak di?",
+    "options": [
+      "Mahatma Gandhi",
+      "Peru",
+      "Rom",
+      "Portugis"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sj-17",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Taj Mahal terletak di?",
+    "options": [
+      "China",
+      "1896",
+      "Titanic",
+      "India"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sj-18",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Angkor Wat terletak di?",
+    "options": [
+      "Rom",
+      "Kemboja",
+      "1957",
+      "1963"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-19",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Machu Picchu terletak di?",
+    "options": [
+      "Belgium",
+      "Peru",
+      "1914",
+      "1945"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-20",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tamadun yang menggunakan tulisan hieroglif?",
+    "options": [
+      "1989",
+      "Mesir Purba",
+      "Parameswara",
+      "Belgium"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-21",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun Tembok Berlin runtuh?",
+    "options": [
+      "Rom",
+      "1989",
+      "India",
+      "Belanda"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-22",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun PBB ditubuhkan?",
+    "options": [
+      "Athens",
+      "Parameswara",
+      "1989",
+      "1945"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sj-23",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun ASEAN ditubuhkan?",
+    "options": [
+      "1914",
+      "1967",
+      "1896",
+      "1945"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-24",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Negara lokasi Hiroshima?",
+    "options": [
+      "Athens",
+      "Titanic",
+      "Jepun",
+      "1967"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sj-25",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Negara lokasi Waterloo 1815?",
+    "options": [
+      "1945",
+      "Belgium",
+      "Yuri Gagarin",
+      "Kemboja"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-26",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tokoh yang dikenali sebagai Bapa Kemerdekaan India?",
+    "options": [
+      "1967",
+      "1912",
+      "Itali",
+      "Mahatma Gandhi"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sj-27",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun Sukan Olimpik moden pertama?",
+    "options": [
+      "China",
+      "1896",
+      "Rom",
+      "Belanda"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sj-28",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Bandar Sukan Olimpik moden pertama?",
+    "options": [
+      "Athens",
+      "Parameswara",
+      "Rom",
+      "1969"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sj-29",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Tahun Titanic mula belayar?",
+    "options": [
+      "1912",
+      "Portugis",
+      "India",
+      "1969"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sj-30",
+    "category": "Sejarah",
+    "text": "Apakah jawapan bagi: Negara asal Revolusi Perindustrian?",
+    "options": [
+      "Kemboja",
+      "Jepun",
+      "Britain",
+      "1969"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sk-01",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Pemain bola sepak satu pasukan di padang?",
+    "options": [
+      "Tenis",
+      "Catur",
+      "42.195",
+      "11"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-02",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Alat pukulan badminton?",
+    "options": [
+      "Tenis",
+      "Polo",
+      "Raket",
+      "Besbol"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sk-03",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Bilangan gelang Olimpik?",
+    "options": [
+      "Judo",
+      "Raket",
+      "5",
+      "Hoki ais"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sk-04",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Skor kosong dalam tenis?",
+    "options": [
+      "Polo",
+      "Memanah",
+      "Love",
+      "Judo"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sk-05",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Mata lontaran bebas bola keranjang?",
+    "options": [
+      "Tinju",
+      "Love",
+      "1",
+      "Bola sepak"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "sk-06",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Pemain bola keranjang satu pasukan di gelanggang?",
+    "options": [
+      "1",
+      "Boling",
+      "Kriket",
+      "5"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-07",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Pemain bola tampar satu pasukan di gelanggang?",
+    "options": [
+      "Love",
+      "7",
+      "Luncur air",
+      "6"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-08",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Pemain futsal satu pasukan di gelanggang?",
+    "options": [
+      "5",
+      "Luncur air",
+      "Badminton",
+      "1"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sk-09",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Pemain ragbi union satu pasukan?",
+    "options": [
+      "Boling",
+      "15",
+      "Luncur air",
+      "400 m"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-10",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Pemain ragbi sevens satu pasukan?",
+    "options": [
+      "Judo",
+      "7",
+      "1",
+      "200 m"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-11",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Jarak maraton dalam kilometer?",
+    "options": [
+      "42.195",
+      "Bola sepak",
+      "Tinju",
+      "200 m"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sk-12",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Acara larian satu pusingan trek standard?",
+    "options": [
+      "400 m",
+      "Judo",
+      "Besbol",
+      "Boling"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sk-13",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Acara larian separuh pusingan trek standard?",
+    "options": [
+      "15",
+      "200 m",
+      "7",
+      "Tenis"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-14",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Acara larian suku pusingan trek standard?",
+    "options": [
+      "Raket",
+      "Besbol",
+      "Ragbi",
+      "100 m"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-15",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan menggunakan shuttlecock?",
+    "options": [
+      "42.195",
+      "Polo",
+      "11",
+      "Badminton"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-16",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan menggunakan puck?",
+    "options": [
+      "Golf",
+      "5",
+      "42.195",
+      "Hoki ais"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-17",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan menggunakan kuda dan mallet?",
+    "options": [
+      "Polo",
+      "Ragbi",
+      "Golf",
+      "7"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sk-18",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan menggunakan papan dan ombak?",
+    "options": [
+      "200 m",
+      "Luncur air",
+      "100 m",
+      "15"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-19",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan menggunakan busur dan anak panah?",
+    "options": [
+      "5",
+      "Bola sepak",
+      "Bola keranjang",
+      "Memanah"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-20",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan menggunakan sarung tangan di gelanggang?",
+    "options": [
+      "Judo",
+      "Tinju",
+      "Polo",
+      "Hoki ais"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-21",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah birdie?",
+    "options": [
+      "Ragbi",
+      "Golf",
+      "100 m",
+      "1"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-22",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah checkmate?",
+    "options": [
+      "100 m",
+      "Ragbi",
+      "Hoki ais",
+      "Catur"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-23",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah strike dan spare?",
+    "options": [
+      "Boling",
+      "5",
+      "Tinju",
+      "Hoki ais"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sk-24",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah scrum?",
+    "options": [
+      "Bola keranjang",
+      "400 m",
+      "Tenis",
+      "Ragbi"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-25",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah home run?",
+    "options": [
+      "Catur",
+      "15",
+      "Ragbi",
+      "Besbol"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "sk-26",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah wicket?",
+    "options": [
+      "Tenis",
+      "Kriket",
+      "Luncur air",
+      "Judo"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-27",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah ippon?",
+    "options": [
+      "Ragbi",
+      "Judo",
+      "7",
+      "100 m"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-28",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah deuce?",
+    "options": [
+      "Tenis",
+      "Polo",
+      "200 m",
+      "Besbol"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "sk-29",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah hat-trick?",
+    "options": [
+      "Polo",
+      "Bola sepak",
+      "200 m",
+      "7"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "sk-30",
+    "category": "Sukan",
+    "text": "Apakah jawapan bagi: Sukan dengan istilah slam dunk?",
+    "options": [
+      "Bola sepak",
+      "5",
+      "Bola keranjang",
+      "100 m"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-01",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Watak utama Home Alone?",
+    "options": [
+      "Big Hero 6",
+      "Zootopia",
+      "Kevin",
+      "WALL-E"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-02",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Anak singa dalam The Lion King?",
+    "options": [
+      "Inside Out",
+      "Simba",
+      "Big Hero 6",
+      "Aladdin"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "hb-03",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Adik-beradik dalam Frozen?",
+    "options": [
+      "Hogwarts",
+      "Anna dan Elsa",
+      "Shrek",
+      "Beauty and the Beast"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "hb-04",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Sekolah sihir Harry Potter?",
+    "options": [
+      "Hogwarts",
+      "Simba",
+      "Brave",
+      "Cars"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "hb-05",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Woody?",
+    "options": [
+      "Luca",
+      "Kevin",
+      "Toy Story",
+      "Pinocchio"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-06",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Buzz Lightyear?",
+    "options": [
+      "Anna dan Elsa",
+      "Aladdin",
+      "Toy Story",
+      "Inside Out"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-07",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Nemo?",
+    "options": [
+      "The Little Mermaid",
+      "Hogwarts",
+      "Up",
+      "Finding Nemo"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "hb-08",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Dory?",
+    "options": [
+      "Hogwarts",
+      "The Little Mermaid",
+      "Finding Nemo",
+      "Pinocchio"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-09",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Shrek?",
+    "options": [
+      "Shrek",
+      "Brave",
+      "Tangled",
+      "Beauty and the Beast"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "hb-10",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Olaf?",
+    "options": [
+      "Moana",
+      "Frozen",
+      "Aladdin",
+      "Up"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "hb-11",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Lightning McQueen?",
+    "options": [
+      "Tangled",
+      "Aladdin",
+      "Inside Out",
+      "Cars"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "hb-12",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Remy si tikus?",
+    "options": [
+      "Pinocchio",
+      "Kung Fu Panda",
+      "Ratatouille",
+      "Beauty and the Beast"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-13",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Miguel dan muzik?",
+    "options": [
+      "Despicable Me",
+      "Pinocchio",
+      "Anna dan Elsa",
+      "Coco"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "hb-14",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Carl dan rumah belon?",
+    "options": [
+      "Aladdin",
+      "Kevin",
+      "Mulan",
+      "Up"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "hb-15",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Moana?",
+    "options": [
+      "Moana",
+      "The Little Mermaid",
+      "Frozen",
+      "Toy Story"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "hb-16",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Baymax?",
+    "options": [
+      "Big Hero 6",
+      "Finding Nemo",
+      "Coco",
+      "Zootopia"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "hb-17",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Po si panda?",
+    "options": [
+      "Cars",
+      "Ratatouille",
+      "Brave",
+      "Kung Fu Panda"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "hb-18",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Gru dan Minions?",
+    "options": [
+      "Ratatouille",
+      "Hogwarts",
+      "Despicable Me",
+      "The Little Mermaid"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-19",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Rapunzel?",
+    "options": [
+      "Kung Fu Panda",
+      "Beauty and the Beast",
+      "Tangled",
+      "Kevin"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-20",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Merida?",
+    "options": [
+      "Hogwarts",
+      "Finding Nemo",
+      "Brave",
+      "Shrek"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-21",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Joy dan Sadness?",
+    "options": [
+      "Mulan",
+      "Inside Out",
+      "Despicable Me",
+      "Encanto"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "hb-22",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan robot WALL-E?",
+    "options": [
+      "WALL-E",
+      "Cars",
+      "Finding Nemo",
+      "Moana"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "hb-23",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan keluarga Madrigal?",
+    "options": [
+      "Cars",
+      "Encanto",
+      "Moana",
+      "Despicable Me"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "hb-24",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Luca?",
+    "options": [
+      "Despicable Me",
+      "Frozen",
+      "Moana",
+      "Luca"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "hb-25",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan arnab Judy Hopps?",
+    "options": [
+      "Aladdin",
+      "Tangled",
+      "Zootopia",
+      "Moana"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-26",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Mulan?",
+    "options": [
+      "Despicable Me",
+      "Kevin",
+      "Mulan",
+      "Up"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "hb-27",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Ariel?",
+    "options": [
+      "Finding Nemo",
+      "The Little Mermaid",
+      "Big Hero 6",
+      "WALL-E"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "hb-28",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Belle?",
+    "options": [
+      "Beauty and the Beast",
+      "Tangled",
+      "Aladdin",
+      "Cars"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "hb-29",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Aladdin?",
+    "options": [
+      "Simba",
+      "Aladdin",
+      "Brave",
+      "Tangled"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "hb-30",
+    "category": "Hiburan",
+    "text": "Apakah jawapan bagi: Filem animasi dengan Pinocchio?",
+    "options": [
+      "Aladdin",
+      "Shrek",
+      "Pinocchio",
+      "Kevin"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-01",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada jarum tetapi tidak menjahit?",
+    "options": [
+      "Api",
+      "Span",
+      "Syiling",
+      "Jam"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-02",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Makin basah apabila mengeringkan?",
+    "options": [
+      "Botol",
+      "Pantulan",
+      "Tuala",
+      "Kipas"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-03",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada gigi tetapi tidak makan?",
+    "options": [
+      "Awan",
+      "Jarum",
+      "Sikat",
+      "Botol"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-04",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada leher tetapi tiada kepala?",
+    "options": [
+      "Awan",
+      "Pantulan",
+      "Botol",
+      "Api"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-05",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Naik tetapi tidak pernah turun?",
+    "options": [
+      "Kamus",
+      "Janji",
+      "Lubang",
+      "Umur"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-06",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada kaki tetapi tidak berjalan?",
+    "options": [
+      "Peta",
+      "Syiling",
+      "Sikat",
+      "Meja"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-07",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada muka tetapi tidak bercakap?",
+    "options": [
+      "Peta",
+      "Umur",
+      "Kamus",
+      "Jam"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-08",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada daun tetapi bukan pokok?",
+    "options": [
+      "Kamus",
+      "Buku",
+      "Pensel",
+      "Jam"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "tt-09",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada mata tetapi tidak melihat?",
+    "options": [
+      "Jarum",
+      "Jam",
+      "Buku",
+      "Peta"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "tt-10",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada kunci tetapi tidak membuka pintu?",
+    "options": [
+      "Pantulan",
+      "Piano",
+      "Lubang",
+      "Janji"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "tt-11",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada tangan tetapi tidak memegang?",
+    "options": [
+      "Span",
+      "Jam",
+      "Jarum",
+      "Kerusi"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "tt-12",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Banyak lubang tetapi boleh menyerap air?",
+    "options": [
+      "Span",
+      "Janji",
+      "Lubang",
+      "Piano"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "tt-13",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Semakin diambil semakin besar?",
+    "options": [
+      "Peta",
+      "Kamus",
+      "Sikat",
+      "Lubang"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-14",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Berjalan tanpa kaki dan berdetik?",
+    "options": [
+      "Buku",
+      "Jam",
+      "Kerusi",
+      "Meja"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "tt-15",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Boleh pecah tanpa disentuh?",
+    "options": [
+      "Peta",
+      "Kipas",
+      "Sikat",
+      "Janji"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-16",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada kepala dan ekor tetapi tiada badan?",
+    "options": [
+      "Botol",
+      "Meja",
+      "Syiling",
+      "Awan"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-17",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Penuh perkataan tetapi tidak bercakap?",
+    "options": [
+      "Api",
+      "Umur",
+      "Kamus",
+      "Awan"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-18",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Boleh terbang tanpa sayap dan menangis tanpa mata?",
+    "options": [
+      "Kamus",
+      "Pensel",
+      "Lubang",
+      "Awan"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-19",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada bandar dan jalan tetapi tiada rumah sebenar?",
+    "options": [
+      "Jarum",
+      "Lubang",
+      "Kerusi",
+      "Peta"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-20",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Makin digunakan makin pendek?",
+    "options": [
+      "Lubang",
+      "Buku",
+      "Pensel",
+      "Span"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-21",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Tidak hidup tetapi boleh membesar apabila dibakar?",
+    "options": [
+      "Buku",
+      "Lubang",
+      "Api",
+      "Pensel"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-22",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Boleh dilihat dalam cermin tetapi tidak disentuh?",
+    "options": [
+      "Api",
+      "Pantulan",
+      "Span",
+      "Piano"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "tt-23",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada halaman tetapi bukan taman?",
+    "options": [
+      "Api",
+      "Buku",
+      "Jarum",
+      "Kipas"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "tt-24",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Berputar tetapi tidak bergerak dari tempatnya?",
+    "options": [
+      "Buku",
+      "Sikat",
+      "Kipas",
+      "Buah"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-25",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Boleh menyimpan air tanpa penutup?",
+    "options": [
+      "Janji",
+      "Kipas",
+      "Span",
+      "Awan"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-26",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada empat kaki tetapi tidak berlari?",
+    "options": [
+      "Piano",
+      "Kerusi",
+      "Awan",
+      "Botol"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "tt-27",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada nombor tetapi bukan kalkulator?",
+    "options": [
+      "Pantulan",
+      "Piano",
+      "Kipas",
+      "Jam"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-28",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada banyak kekunci tetapi bukan komputer?",
+    "options": [
+      "Janji",
+      "Meja",
+      "Umur",
+      "Piano"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "tt-29",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Boleh dibuka tetapi bukan pintu?",
+    "options": [
+      "Syiling",
+      "Kipas",
+      "Buku",
+      "Piano"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "tt-30",
+    "category": "Teka-teki",
+    "text": "Apakah jawapan bagi: Ada kulit tetapi bukan haiwan?",
+    "options": [
+      "Api",
+      "Kipas",
+      "Buah",
+      "Sikat"
+    ],
+    "answer": 2
+  }
+]
